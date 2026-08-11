@@ -1,0 +1,34 @@
+# DIY Dataset Configuration
+
+dataset:
+  name: "diy_d90w10"
+  epsilon: 20  # DBSCAN epsilon for location clustering
+  previous_day: [7]  # List of previous days for sequence generation
+
+preprocessing:
+  # Location clustering parameters
+  location:
+    num_samples: 2  # Minimum samples for DBSCAN
+    distance_metric: "haversine"
+    agg_level: "dataset"
+  
+  staypoint_merging:
+    max_time_gap: "1min" 
+  
+  quality_filter:
+    day_filter: 90  
+    window_size: 10  
+    min_thres: 0.6  
+    mean_thres: 0.7  
+  
+  max_duration: 2880  # 2 days - 1 (60 * 24 * 2)
+  
+  min_sequence_length: 3 
+  
+  # Train/validation/test split ratios (per user)
+  split:
+    train: 0.8
+    val: 0.1
+    test: 0.1
+
+random_seed: 42

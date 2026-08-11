@@ -1,0 +1,8 @@
+{
+  "torch": "1.12.1",
+  "cuda_available": true,
+  "cuda_version": "11.3",
+  "numpy": "1.24.3",
+  "python": "3.9.19 | packaged by conda-forge | (main, Mar 20 2024, 12:50:21) \n[GCC 12.3.0]",
+  "timestamp": "2026-08-11T00:20:20.055743"
+}
